@@ -1,0 +1,19 @@
+{
+  "transactions_rows_read": 42,
+  "canonical_transaction_versions_considered": 40,
+  "valid_transaction_rows_kept": 36,
+  "duplicate_rows_set_aside": 2,
+  "rows_quarantined": 4,
+  "quarantine_reasons": {
+    "INVALID_AMOUNT": 1,
+    "MISSING_MERCHANT_ID": 1,
+    "UNKNOWN_MERCHANT_ID": 1,
+    "UNSUPPORTED_TRANSACTION_TYPE": 1
+  },
+  "merchants_rows_read": 9,
+  "screening_rows_read": 10,
+  "unmatched_screening_rows_set_aside": 1,
+  "report_as_of_transaction_date": "2026-02-05",
+  "screening_currentness_rule": "maximum checked_at per known merchant",
+  "risk_rule": "effective-dated risk record containing transaction_date"
+}

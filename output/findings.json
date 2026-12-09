@@ -1,0 +1,10 @@
+[
+  {
+    "finding": "Highest completed refund-to-sales percentage",
+    "detail": "M104 (Harbor Retail) has 41.67% completed refunds relative to completed sales."
+  },
+  {
+    "finding": "Higher refund percentage combined with a review signal",
+    "detail": "M102 (23.53%, risk=MEDIUM, screening=CONFIRMED_MATCH); M104 (41.67%, risk=HIGH, screening=POSSIBLE_MATCH)"
+  }
+]

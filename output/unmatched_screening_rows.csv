@@ -1,0 +1,2 @@
+screening_id,merchant_id,result,checked_at,reason
+S010,M999,POSSIBLE_MATCH,2026-02-09T10:00:00Z,UNKNOWN_MERCHANT_ID

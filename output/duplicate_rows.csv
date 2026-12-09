@@ -1,0 +1,3 @@
+transaction_id,merchant_id,type,transaction_date,loaded_at,amount_usd,status,original_transaction_id,source_row,duplicate_reason,selected_source_row
+T006,M102,SALE,2026-01-20,2026-01-20T01:00:00Z,150.00,COMPLETED,,7,SUPERSEDED_BY_LATER_LOADED_AT,38
+T008,M103,SALE,2026-01-19,2026-01-19T01:00:00Z,100.00,COMPLETED,,9,EXACT_DUPLICATE,39
