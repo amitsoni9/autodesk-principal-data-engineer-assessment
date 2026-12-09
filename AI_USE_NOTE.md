@@ -1,5 +1,19 @@
-AI use note
+ChatGPT was used as an assistance tool during this assessment to interpret the requirements, explore implementation approaches, suggest data-handling decisions, draft parts of the documentation, and identify test scenarios.
 
-ChatGPT was used to help interpret the assessment brief, propose implementation structure and data-handling decisions, draft documentation, and identify test cases. The generated implementation was run against the supplied fictional CSV files, and six automated checks passed in this environment.
+I reviewed the implementation and executed the pipeline locally against the supplied fictional CSV files. I also ran the automated unit tests (all six passed) and an independent verification script to check key output counts, transaction corrections, late-arriving refunds, merchant-level calculations, and output consistency.
 
-Before submission, I will personally review the code and outputs, rerun the command and tests locally, and verify that I can explain the T006 correction, late-arriving R005 refund, effective-dated risk join, screening selection, quarantine decisions, and report findings. I will update this note if my own checks identify any differences.
+I personally reviewed the key business and engineering decisions, including:
+
+Selection of the corrected transaction version for T006.
+
+Treatment of the late-arriving refund R005.
+
+Effective-dated merchant risk classification.
+
+Selection of the latest screening result.
+
+Quarantine handling for invalid or unmatched transactions.
+
+Merchant-level reporting and refund-rate calculations.
+
+I take responsibility for the submitted implementation, its assumptions, and the interpretation of the generated outputs.
