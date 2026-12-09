@@ -105,9 +105,3 @@ For a materially larger, continuously arriving dataset, I would retain the same 
 - Protect screening and compliance attributes with least-privilege access, lineage and audit logs.
 
 For the take-home scale, a local Python pipeline is intentionally simpler and easier to inspect. A distributed platform is not necessary for these files.
-
-## AI use note
-
-ChatGPT was used to help interpret the brief, propose implementation structure and data-handling decisions, draft documentation, and identify test cases. The generated implementation was run against the supplied fictional CSV files, and six automated checks passed in this environment.
-
-Before submission, I will personally review the code and outputs, rerun the command and tests locally, and verify that I can explain the key decisions and findings. I will update this note if my own checks identify any differences.
